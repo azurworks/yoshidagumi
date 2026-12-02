@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Azur Hour｜Where people meet, something begins.</title>
+<title>Azur Hour｜Meet bigger.</title>
 <meta name="description" content="Azur Hour は株式会社吉田組が企画・運営するイベントシリーズです。音楽、食、会話、場所を組み合わせ、人が自然に出会える時間をつくっています。次回 SWEET SESSION — WELLNESS NIGHT は 2026年12月18日（金）和歌山で開催。">
-<meta property="og:title" content="Azur Hour｜Where people meet, something begins.">
+<meta property="og:title" content="Azur Hour｜Meet bigger.">
 <meta property="og:description" content="音楽、食、会話、場所。人が自然に出会える時間をつくるイベントシリーズ。次回 12.18 Fri SWEET SESSION。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kimino-yoshidagumi.com/azur-hour.html">
@@ -25,9 +25,11 @@
 </script>
 <style>
 :root{
-  --bg:#FFFFFF; --soft:#F2F7FB; --soft-2:#E6F0F7; --line:#E1EAF1;
-  --ink:#0E1114; --ink2:#4A5259; --mute:#858D94;
-  --sky:#BFE2F6; --orange:#FFA552;
+  /* 3色：白・アクア（Pantone 2027 Aqua Splash 告知画像の水面より・ビビッド寄せ）・黒 */
+  --bg:#FFFFFF; --soft:#F4F4F4; --soft-2:#EAEAEA; --line:#E4E4E4;
+  --ink:#0B0B0B; --ink2:#4D4D4D; --mute:#8A8A8A;
+  --aqua:#1CC2CB; --aqua-hi:#4FD1D8;
+  --sky:var(--aqua); --orange:var(--aqua);
   --sans:'Inter Tight','Noto Sans JP',sans-serif; --jp:'Noto Sans JP',sans-serif;
   --pad:clamp(16px,2.2vw,28px); --gap:clamp(96px,11vw,168px);
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -55,14 +57,14 @@ img,video{display:block;max-width:100%}
 .btn.glass{background:rgba(255,255,255,0.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
 .btn.glass:hover{background:rgba(255,255,255,0.28)}
 .btn.dark{background:var(--ink);color:#fff}
-.btn.dark:hover{background:#2A3036}
+.btn.dark:hover{background:#262626}
 .btn.or{background:var(--orange);color:var(--ink);font-weight:600}
-.btn.or:hover{background:#FFB46B}
+.btn.or:hover{background:var(--aqua-hi)}
 .btn.line{border:1px solid var(--line);color:var(--ink)}
 .btn.line:hover{border-color:var(--ink)}
 
 /* HERO */
-.hero{position:relative;height:calc(100svh - 20px);min-height:620px;max-height:980px;margin:10px;border-radius:10px;overflow:hidden;color:#fff;isolation:isolate;background:#14171B}
+.hero{position:relative;height:calc(100svh - 20px);min-height:620px;max-height:980px;margin:10px;border-radius:10px;overflow:hidden;color:#fff;isolation:isolate;background:#0B0B0B}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.02)}
 .hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0.38) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 52%,rgba(0,0,0,0.55) 100%)}
 .nav{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:26px;padding:20px 22px;font-size:13px;font-weight:500;letter-spacing:-0.01em}
@@ -72,14 +74,15 @@ img,video{display:block;max-width:100%}
 .nav .meta{margin-left:auto;display:flex;gap:22px;font-variant-numeric:tabular-nums;opacity:.86}
 .nav .meta span{white-space:nowrap}
 .stack{position:absolute;right:14px;top:62px;display:grid;gap:8px;width:300px}
-.pc{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 10px 9px 9px;border-radius:8px;background:rgba(244,244,240,0.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);color:var(--ink);transition:background .25s,transform .35s var(--ease)}
+.pc{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 10px 9px 9px;border-radius:8px;background:rgba(255,255,255,0.8);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);color:var(--ink);transition:background .25s,transform .35s var(--ease)}
 .pc:hover{background:rgba(255,255,255,0.94);transform:translateY(-2px)}
 .pc img{width:36px;height:36px;border-radius:6px;object-fit:cover}
 .pc b{display:block;font-size:12.5px;font-weight:600;letter-spacing:-0.015em}
 .pc small{display:block;font-size:11.5px;color:var(--ink2);margin-top:1px;font-variant-numeric:tabular-nums}
-.pc i{font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:0.06em;background:rgba(14,17,20,0.07);border-radius:4px;padding:4px 7px}
+.pc i{font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:0.06em;background:rgba(0,0,0,0.07);border-radius:4px;padding:4px 7px}
 .hero-copy{position:absolute;left:22px;right:22px;bottom:26px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
-.hero-copy h1{font-weight:500;font-size:clamp(36px,4.6vw,68px);line-height:0.98;letter-spacing:-0.05em;margin:0}
+.hero-copy h1{font-weight:500;font-size:clamp(54px,10vw,156px);line-height:0.9;letter-spacing:-0.055em;margin:0;white-space:nowrap}
+.hero-copy h1 + p{margin-top:max(22px,1.6vw)}
 .hero-copy p{font-family:var(--jp);font-size:13px;line-height:1.9;margin:14px 0 18px;opacity:.86;word-break:keep-all;overflow-wrap:anywhere}
 .cue{font-size:12px;font-weight:500;opacity:.8;white-space:nowrap;display:flex;align-items:center;gap:10px}
 .cue i{width:1px;height:28px;background:rgba(255,255,255,0.6);position:relative;overflow:hidden}
@@ -87,13 +90,13 @@ img,video{display:block;max-width:100%}
 @keyframes cue{to{top:100%}}
 
 /* FLOATING NAV (after hero) */
-.fnav{position:fixed;left:50%;top:14px;z-index:50;transform:translate(-50%,-140%);transition:transform .5s var(--ease);display:flex;align-items:center;gap:4px;padding:5px;border-radius:10px;background:rgba(255,255,255,0.86);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 rgba(14,17,20,0.06),0 10px 30px rgba(14,17,20,0.08);font-size:13px;font-weight:500;letter-spacing:-0.01em}
+.fnav{position:fixed;left:50%;top:14px;z-index:50;transform:translate(-50%,-140%);transition:transform .5s var(--ease);display:flex;align-items:center;gap:4px;padding:5px;border-radius:10px;background:rgba(255,255,255,0.86);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 rgba(0,0,0,0.06),0 10px 30px rgba(0,0,0,0.08);font-size:13px;font-weight:500;letter-spacing:-0.01em}
 .fnav.on{transform:translate(-50%,0)}
 .fnav a{padding:8px 12px;border-radius:7px;white-space:nowrap;transition:background .2s}
 .fnav a:hover{background:var(--soft)}
 .fnav .brand{padding-right:16px}
 .fnav .btn{padding:8px 12px;font-size:12.5px}
-.fnav .btn:hover{background:#FFB46B}
+.fnav .btn:hover{background:var(--aqua-hi)}
 
 /* ABOUT */
 .about{padding:var(--gap) var(--pad) 0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:end}
@@ -112,7 +115,7 @@ img,video{display:block;max-width:100%}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .tabs{display:flex;gap:4px;padding:4px;border-radius:8px;background:var(--soft)}
 .tabs button{border:0;background:none;font:inherit;font-size:12.5px;font-weight:500;color:var(--ink2);padding:8px 13px;border-radius:6px;cursor:pointer;transition:background .2s,color .2s}
-.tabs button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(14,17,20,0.08)}
+.tabs button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,0.08)}
 .shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px}
 .item{display:block}
 .item[hidden]{display:none}
@@ -126,14 +129,14 @@ img,video{display:block;max-width:100%}
 .item .row{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px;font-weight:600;letter-spacing:-0.02em}
 .item .row span:last-child{font-variant-numeric:tabular-nums}
 .item .sub{display:flex;justify-content:space-between;gap:12px;margin-top:4px;font-family:var(--jp);font-size:12px;color:var(--mute)}
-.item.ghost .ph{display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:#1B3A8C;isolation:isolate}
+.item.ghost .ph{display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:var(--ink);isolation:isolate}
 .item.ghost .ph img{position:absolute;inset:0;z-index:-1}
 .item.ghost .ph b{font-size:clamp(44px,5vw,76px);font-weight:500;letter-spacing:-0.05em;color:#fff;line-height:1;-webkit-text-stroke:0}
 .item.ghost .ph span{font-family:var(--jp);font-size:13px;line-height:1.9;color:rgba(255,255,255,0.9);word-break:keep-all;overflow-wrap:anywhere}
 
 /* CATS */
 .cats{display:flex;gap:10px;height:clamp(540px,78vh,800px);margin:clamp(56px,7vw,96px) var(--pad) 0}
-.cat{position:relative;flex:1 1 0;overflow:hidden;border-radius:6px;color:#fff;transition:flex-grow .9s var(--ease);isolation:isolate;background:#14171B}
+.cat{position:relative;flex:1 1 0;overflow:hidden;border-radius:6px;color:#fff;transition:flex-grow .9s var(--ease);isolation:isolate;background:#0B0B0B}
 .cats:hover .cat{flex-grow:.82}
 .cats .cat:hover{flex-grow:1.5}
 .cat img,.cat video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease);z-index:-2}
@@ -150,7 +153,7 @@ img,video{display:block;max-width:100%}
 .next{padding:var(--gap) var(--pad) 0}
 .card{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,88px);margin-top:36px;align-items:start}
 .poster{position:sticky;top:84px;background:var(--soft);border-radius:8px;padding:clamp(20px,3.4vw,52px);display:grid;place-items:center}
-.poster img{width:100%;max-width:400px;height:auto;aspect-ratio:1080/1919;object-fit:cover;border-radius:4px;box-shadow:0 30px 60px -28px rgba(30,60,90,0.45)}
+.poster img{width:100%;max-width:400px;height:auto;aspect-ratio:1080/1919;object-fit:cover;border-radius:4px;box-shadow:0 30px 60px -28px rgba(0,0,0,0.4)}
 .info .lbl{margin-bottom:6px}
 .info h3{font-weight:500;font-size:clamp(40px,5vw,76px);line-height:.96;letter-spacing:-0.055em;margin:0}
 .info h3 span{color:var(--mute)}
@@ -164,8 +167,8 @@ img,video{display:block;max-width:100%}
 .tt dd.r{font-family:var(--sans);font-weight:500;color:var(--ink);text-align:right;white-space:nowrap}
 .buy{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-top:28px;padding:18px 18px 18px 22px;border-radius:8px;background:var(--ink);color:#fff}
 .price{font-weight:500;font-size:34px;letter-spacing:-0.045em;font-variant-numeric:tabular-nums}
-.price small{font-family:var(--jp);font-size:12px;color:#A6AEB5;margin-left:8px;letter-spacing:0}
-.cd{font-size:12px;color:#A6AEB5;margin-top:2px;font-variant-numeric:tabular-nums}
+.price small{font-family:var(--jp);font-size:12px;color:#A3A3A3;margin-left:8px;letter-spacing:0}
+.cd{font-size:12px;color:#A3A3A3;margin-top:2px;font-variant-numeric:tabular-nums}
 .cd b{color:var(--sky);font-weight:600}
 .note{font-family:var(--jp);font-size:12.5px;line-height:1.85;color:var(--mute);margin-top:12px}
 .dm{margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:16px 16px 14px;background:#fff}
@@ -174,7 +177,7 @@ img,video{display:block;max-width:100%}
 .dm-h a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .dm-msg{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding:10px 10px 10px 14px;border-radius:6px;background:var(--soft);font-family:var(--jp);font-size:13px;color:var(--ink)}
 .dm-msg button{flex:none;border:0;border-radius:5px;background:var(--ink);color:#fff;font:inherit;font-size:12px;font-weight:600;padding:7px 12px;cursor:pointer;transition:background .2s}
-.dm-msg button:hover{background:#2A3036}
+.dm-msg button:hover{background:#262626}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
 .steps div{background:var(--soft);border-radius:6px;padding:14px 14px 16px}
 .steps small{display:block;font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums}
@@ -187,12 +190,12 @@ img,video{display:block;max-width:100%}
 .foot h2{font-weight:500;font-size:clamp(28px,3.2vw,46px);line-height:1;letter-spacing:-0.045em;margin:0}
 .foot h2 span{color:var(--sky)}
 .foot h2 + .btn{margin-top:22px}
-.foot .k{font-size:12px;color:#8D969E;margin-bottom:10px}
-.foot a.f{display:block;font-size:13.5px;line-height:2.15;color:#D9DEE2;transition:color .2s}
+.foot .k{font-size:12px;color:#8A8A8A;margin-bottom:10px}
+.foot a.f{display:block;font-size:13.5px;line-height:2.15;color:#DADADA;transition:color .2s}
 .foot a.f:hover{color:#fff}
-.foot-bot{margin-top:44px;padding-top:16px;border-top:1px solid #262C32;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--jp);font-size:11.5px;line-height:1.9;color:#8D969E}
-.foot-bot a{color:#C9D0D6;text-decoration:underline;text-underline-offset:3px}
-.mark{font-weight:500;font-size:clamp(64px,17.5vw,300px);line-height:.78;letter-spacing:-0.065em;margin:28px 0 0 -0.04em;white-space:nowrap;color:#1D2328;user-select:none}
+.foot-bot{margin-top:44px;padding-top:16px;border-top:1px solid #222222;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--jp);font-size:11.5px;line-height:1.9;color:#8A8A8A}
+.foot-bot a{color:#CACACA;text-decoration:underline;text-underline-offset:3px}
+.mark{font-weight:500;font-size:clamp(64px,17.5vw,300px);line-height:.78;letter-spacing:-0.065em;margin:28px 0 0 -0.04em;white-space:nowrap;color:#1C1C1C;user-select:none}
 
 @media (max-width:1000px){.nav .meta span:first-child{display:none}}
 @media (max-width:820px){
@@ -240,8 +243,8 @@ img,video{display:block;max-width:100%}
   </div>
   <div class="hero-copy">
     <div>
-      <h1>Where people meet,<br>something begins.</h1>
-      <p>音楽、<wbr>食、<wbr>会話、<wbr>場所。<wbr>人が<wbr>自然に<wbr>出会える<wbr>時間を<wbr>つくっています。</p>
+      <h1>Meet bigger.</h1>
+      <p>より<wbr>大きな<wbr>世界と、<wbr>まだ<wbr>知らない<wbr>誰かに<wbr>出会う<wbr>時間を<wbr>つくっています。</p>
       <a href="#next" class="btn glass">Next hour — Dec 18 <span class="ar">↗</span></a>
     </div>
     <div class="cue">Scroll <i></i></div>
@@ -262,7 +265,7 @@ img,video{display:block;max-width:100%}
     <h2 class="h2">An event series for people who still like <span>meeting in person.</span></h2>
   </div>
   <div class="rv">
-    <p class="k">AIが<wbr>どれだけ<wbr>進化しても、<wbr>人の心を<wbr>動かすことだけは、<wbr>人にしか<wbr>できない。</p>
+    <p class="k">どれだけ<wbr>便利に<wbr>なっても、<wbr>人の心を<wbr>動かすのは、<wbr>いつも<wbr>人だ。</p>
     <p>調べれば<wbr>すぐ答えが<wbr>出る時代に、<wbr>答えのない<wbr>時間を<wbr>つくりたい。<wbr>音楽、<wbr>食、<wbr>会話、<wbr>場所を<wbr>組み合わせて、<wbr>名前も<wbr>知らなかった<wbr>人と<wbr>話せる夜を<wbr>用意しています。</p>
   </div>
 </section>
